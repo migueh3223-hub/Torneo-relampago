@@ -15,25 +15,25 @@ const goleadoresDePrueba = [
   { nombre: "Pedro", equipo: "Pumas", goles: 1 },
 ];
 
-console.log("--- formatearTabla(ordenarTabla) ---");
+console.log("formatearTabla(ordenarTabla)");
 const ordenada = ordenarTabla(tablaDePrueba);
 for (const fila of formatearTabla(ordenada)) {
   console.log(fila);
 }
 
-console.log("--- la tabla original no cambió ---");
+console.log("la tabla original no cambió");
 console.log(tablaDePrueba[0].nombre);
 
-console.log("--- nombresInvictos ---");
+console.log("nombresInvictos");
 console.log(nombresInvictos(tablaDePrueba).join(", "));
 
-console.log("--- totalGoles ---");
+console.log("totalGoles");
 console.log(totalGoles(tablaDePrueba));
 
-console.log("--- goleadorDelTorneo ---");
+console.log("goleadorDelTorneo");
 const mejor = goleadorDelTorneo(goleadoresDePrueba);
-console.log(`${mejor.nombre} (${mejor.equipo}) - ${mejor.goles} goles`);
+console.log(`${mejor.nombre} (${mejor.equipo}) ${mejor.goles} goles`);
 
-console.log("--- goleadoresDeEquipo ---");
+console.log("goleadoresDeEquipo");
 console.log(goleadoresDeEquipo(goleadoresDePrueba, "Leones").join(", "));
 console.log(goleadoresDeEquipo(goleadoresDePrueba, "Búhos").length);
