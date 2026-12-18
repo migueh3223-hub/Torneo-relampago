@@ -1,18 +1,18 @@
 const { crearEquipo, crearTabla, buscarEquipo, registrarPartido } = require("../src/equipos");
 
-console.log("--- crearEquipo ---");
+console.log("crearEquipo");
 console.log(JSON.stringify(crearEquipo("Tigres")));
 
-console.log("--- crearTabla ---");
+console.log("crearTabla");
 const tabla = crearTabla(["Tigres", "Leones", "Pumas"]);
 console.log(tabla.length);
 console.log(tabla[2].nombre);
 
-console.log("--- buscarEquipo ---");
+console.log("buscarEquipo");
 console.log(buscarEquipo(tabla, "Leones").nombre);
 console.log(buscarEquipo(tabla, "Águilas"));
 
-console.log("--- registrarPartido ---");
+console.log("registrarPartido");
 registrarPartido(tabla, { local: "Tigres", visitante: "Leones", golesLocal: 3, golesVisitante: 1 });
 registrarPartido(tabla, { local: "Pumas", visitante: "Tigres", golesLocal: 2, golesVisitante: 2 });
 registrarPartido(tabla, { local: "Leones", visitante: "Pumas", golesLocal: 0, golesVisitante: 1 });

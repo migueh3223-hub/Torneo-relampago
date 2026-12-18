@@ -10,9 +10,9 @@ const {
   goleadoresDeEquipo,
 } = require("./src/reportes");
 
-console.log("=== TORNEO RELÁMPAGO DEL BARRIO ===");
+console.log("TORNEO RELÁMPAGO DEL BARRIO");
 console.log("");
-console.log("--- Partidos ---");
+console.log("Partidos");
 
 const tabla = crearTabla(nombresEquipos);
 let validos = 0;
@@ -34,20 +34,20 @@ console.log("");
 console.log(`Partidos válidos: ${validos} | Descartados: ${descartados}`);
 console.log("");
 
-console.log("--- Tabla de posiciones ---");
+console.log("Tabla de posiciones");
 const ordenada = ordenarTabla(tabla);
 for (const fila of formatearTabla(ordenada)) {
   console.log(fila);
 }
 
 console.log("");
-console.log("--- Goles a favor ---");
+console.log("Goles a favor");
 for (const equipo of ordenada) {
   console.log(`${equipo.nombre}: ${barraDeGoles(equipo.gf)} ${equipo.gf}`);
 }
 
 console.log("");
-console.log("--- Resumen ---");
+console.log("Resumen");
 const campeon = ordenada[0].nombre;
 const total = totalGoles(tabla);
 const goleador = goleadorDelTorneo(goleadores);
